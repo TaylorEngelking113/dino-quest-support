@@ -33,3 +33,5 @@ Please include your iPad model and iPadOS version in your email.
 ## Privacy
 
 Dino Quest collects nothing. The full policy is on the [privacy page](privacy.html) and inside the game, in the grown-ups corner.
+
+© 2026 Pocket Stomp Games
